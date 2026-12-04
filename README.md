@@ -143,3 +143,7 @@ Trained on the [AI4I 2020 Predictive Maintenance Dataset](https://archive.ics.uc
 from the UCI Machine Learning Repository, licensed CC BY 4.0. Built with
 open source libraries including XGBoost, LightGBM, SHAP, MLflow, LangGraph,
 FastAPI, React and Recharts.
+
+---
+
+© 2026 Ria Jha. All rights reserved.
